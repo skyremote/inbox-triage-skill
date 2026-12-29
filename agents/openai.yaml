@@ -1,0 +1,4 @@
+interface:
+  display_name: "Inbox Triage"
+  short_description: "Draft support replies and reuse edits you approve"
+  default_prompt: "Use $inbox-triage to run the fictional invoice example and show me what to check before sending."
